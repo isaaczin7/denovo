@@ -1,0 +1,140 @@
+.equipe {
+  padding: 0 16px;
+}
+
+.aba-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.abas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.abas label {
+  padding: 12px 24px;
+  border: 2px solid #dcebe1;
+  border-radius: 30px;
+  background: #fff;
+  color: var(--verde-escuro);
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px #163a2810;
+  transition: 0.2s ease;
+}
+
+.abas label:hover {
+  border-color: var(--verde);
+  transform: translateY(-3px);
+}
+
+#aba-direcao:checked ~ .abas label[for="aba-direcao"],
+#aba-secretaria:checked ~ .abas label[for="aba-secretaria"],
+#aba-cozinha:checked ~ .abas label[for="aba-cozinha"],
+#aba-professores:checked ~ .abas label[for="aba-professores"],
+#aba-zeladores:checked ~ .abas label[for="aba-zeladores"],
+#aba-vigilancia:checked ~ .abas label[for="aba-vigilancia"] {
+  background: linear-gradient(135deg, #064d31, #087443);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 8px 20px #08744340;
+}
+
+.aba-radio:focus-visible ~ .abas label {
+  outline: 3px solid #3fb37f;
+  outline-offset: 2px;
+}
+
+.painel {
+  display: none;
+}
+
+#aba-direcao:checked ~ .paineis #painel-direcao,
+#aba-secretaria:checked ~ .paineis #painel-secretaria,
+#aba-cozinha:checked ~ .paineis #painel-cozinha,
+#aba-professores:checked ~ .paineis #painel-professores,
+#aba-zeladores:checked ~ .paineis #painel-zeladores,
+#aba-vigilancia:checked ~ .paineis #painel-vigilancia {
+  display: block;
+}
+
+.painel .setor:first-child {
+  margin-top: 0;
+}
+
+.pessoas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.pessoa {
+  flex: none;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 430px;
+  padding: 26px 24px 30px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #064d31, #087443) top / 100% 130px no-repeat, linear-gradient(180deg, #ffffff 0%, #eef7f1 100%);
+  border: 1px solid #cfe5d8;
+  border-radius: 28px;
+  box-shadow: 0 12px 32px #163a2818;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.pessoa a {
+  display: block;
+  width: 200px;
+  margin: 0 auto 18px;
+}
+
+.pessoa img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #f5faf6;
+  box-shadow: 0 6px 16px #163a2833;
+  transition: 0.2s ease;
+}
+
+.pessoa a:hover img {
+  transform: scale(1.05);
+}
+
+.pessoa h3 {
+  margin: 0 0 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e6f4ec;
+  color: var(--verde-escuro);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.pessoa .cargo {
+  margin: 0;
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 600px) {
+  .abas { gap: 8px; margin-bottom: 30px; }
+  .abas label { padding: 10px 16px; font-size: 14px; }
+}

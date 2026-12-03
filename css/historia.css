@@ -1,0 +1,182 @@
+.hist-intro {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.hist-intro h2,
+.hist-titulo h2,
+.hist-patrona-caixa h2 {
+  margin: 0 0 18px;
+  color: var(--verde-escuro);
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.hist-intro p {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+.hist-tempo-fundo {
+  background: linear-gradient(180deg, #eaf5ee 0%, #f4f7f4 100%);
+}
+
+.hist-tempo-interno {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.hist-titulo {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.linha-tempo {
+  position: relative;
+  padding-left: 50px;
+}
+
+.linha-tempo::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 14px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #3fb37f, var(--verde-escuro));
+}
+
+.marco {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.marco:last-child {
+  margin-bottom: 0;
+}
+
+.marco::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -45px;
+  width: 22px;
+  height: 22px;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: var(--verde);
+  box-shadow: 0 0 0 4px #3fb37f55;
+}
+
+.marco-ano {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 5px 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #064d31, #087443);
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.marco-caixa {
+  padding: 26px 28px;
+  background: #fff;
+  border: 1px solid #dcebe1;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px #163a2812;
+  transition: 0.3s ease;
+}
+
+.marco-caixa:hover {
+  transform: translateX(8px);
+  box-shadow: 0 16px 36px #163a2825;
+}
+
+.marco-caixa h3 {
+  margin: 0 0 8px;
+  color: var(--verde-escuro);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.marco-caixa p {
+  margin: 0;
+  color: #4a5a50;
+}
+
+.marco-hoje .marco-caixa {
+  background: linear-gradient(135deg, #064d31, #087443);
+  border-color: transparent;
+  color: #fff;
+}
+
+.marco-hoje .marco-caixa h3 {
+  color: #fff;
+}
+
+.marco-hoje .marco-caixa p {
+  color: #d7f5e4;
+}
+
+.marco-hoje .marco-ano {
+  background: #3fb37f;
+}
+
+.hist-patrona {
+  padding: 80px 20px 20px;
+}
+
+.hist-patrona-caixa {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #dcebe1;
+  border-left: 8px solid var(--verde);
+  border-radius: 24px;
+  box-shadow: 0 12px 32px #163a2815;
+}
+
+.hist-patrona-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #e6f4ec;
+  font-size: 42px;
+}
+
+.hist-patrona-caixa h2 {
+  margin-bottom: 10px;
+}
+
+.hist-patrona-caixa p {
+  margin: 0;
+  font-size: 17px;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  .hist-intro { padding: 60px 20px 40px; }
+  .hist-intro p { font-size: 17px; }
+  .hist-tempo-interno { padding: 60px 20px; }
+  .marco-caixa { padding: 22px 20px; }
+  .hist-patrona { padding: 60px 20px 20px; }
+  .hist-patrona-caixa { flex-direction: column; text-align: center; padding: 30px 22px; }
+  .hist-patrona-icone { flex: 0 0 90px; width: 90px; }
+}
+
+@media (max-width: 480px) {
+  .marco-caixa h3 { font-size: 20px; }
+}
